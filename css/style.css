@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  
+}
+.wrapper {
+  background-color: gray;
+  margin: 0px;
+  border: none;
+  padding: 0px;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  gap: 5px;
+}
+
+.intro {
+  text-align: center;
+  border: 1px blue solid;
+}
+
+.intro ul {
+  grid-column: 1fr;
+  text-align: left;
+}
+
+.intro li {
+  list-style-type: none;
+}
+
+.adoption {
+  grid-column: 1fr;
+  border: 1px white solid;
+}
+
+.statement {
+  grid-column: 1fr;
+  color: blue;
+  border: 1px red solid;
+  margin-left: 200px;
+  margin-right: 200px;
+  text-align: justify;
+}
+
+.prayer {
+  grid-column: 1fr;
+  border: 1px black solid;
+}
+
+.reports {
+  grid-column: 1fr;
+  border: 1px yellow solid;
+}
+
+.pastor {
+  border-color: blue;
+}
+
+.music {
+
+}
+
+.property {
+
+}
+
+.technology {
+
+}
+
+.education {
+
+}
+
+.stewardship {
+
+}
+
+.evangelism {
+
+}
+
+.closing {
+  grid-column: 1fr;
+  border: 1px violet solid;
+}
